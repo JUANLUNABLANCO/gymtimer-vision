@@ -6,6 +6,10 @@ dist/
 build/
 coverage/
 
+# python
+__pycache__/
+*.py[cod]
+
 # Private and sensitive material
 private/
 .env

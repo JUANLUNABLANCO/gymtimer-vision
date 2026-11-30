@@ -50,18 +50,18 @@ El taller no incluye actualmente:
 - Arquitectura SaaS, RAG, bases vectoriales o infraestructura de GPU.
 - Entrenamiento o ajuste fino de modelos.
 
-Una ampliación material del alcance requiere una decisión expresa del Ninja.
+Una ampliación material del alcance requiere una decisión expresa del human supervisor.
 
 ## Desarrollo asistido por IA
 
-El taller utiliza un modelo de trabajo supervisado entre el Ninja y ZEUS:
+El taller utiliza un modelo de trabajo supervisado con responsabilidades explícitas:
 
-- **Ninja:** decide el alcance, ejecuta los comandos de terminal, revisa los resultados y acepta cada slice, commit e integración.
-- **ZEUS:** propone, implementa y explica los cambios; diseña las comprobaciones; documenta resultados y se detiene en los puntos de
-  aprobación establecidos.
+- **Human supervisor:** decide el alcance, ejecuta los comandos de terminal, revisa los resultados y acepta cada slice, commit e integración.
+- **AI coding agent:** propone, implementa y explica los cambios; diseña las comprobaciones; documenta resultados y se detiene en los
+  puntos de aprobación establecidos.
 
-ZEUS trabaja directamente, sin delegar la implementación en otros agentes. La asistencia de IA no sustituye la revisión humana ni convierte
-una propuesta en una decisión aprobada.
+El AI coding agent trabaja directamente, sin delegar la implementación en agentes secundarios. La asistencia de IA no sustituye la revisión
+humana ni convierte una propuesta en una decisión aprobada.
 
 ## Metodología
 
@@ -115,7 +115,7 @@ La documentación inicial prevista incluye:
 
 - `docs/project-specifications.md`: objetivos, alcance, requisitos, restricciones y decisiones pendientes.
 - `evidences/README.md`: reglas para registrar resultados, privacidad y trazabilidad.
-- `private/ncc/`: copia operativa del encargo, instrucciones iniciales y retorno para NCC.
+- `private/`: encargo, instrucciones iniciales, material interno y documentación no publicable.
 - `private/youtube/`: material audiovisual local que pueda prepararse en el futuro.
 
 Estas rutas todavía no forman parte del repositorio y se crearán únicamente en las fases autorizadas.
@@ -134,32 +134,30 @@ El proyecto utiliza un repositorio independiente y una estrategia sencilla:
 - `main` contiene únicamente versiones revisadas y aceptadas.
 - Cada slice funcional se desarrolla en una rama `feature/*`.
 - No se utiliza una rama `develop` ni Git Flow completo.
-- La integración en `main` requiere aceptación expresa del Ninja.
+- La integración en `main` requiere aceptación expresa del human supervisor.
 - Los commits y el `push` también requieren autorización.
 
-La identidad de los commits se configura localmente en este repositorio para no afectar a otros proyectos de OLYMPUS.
+La identidad de los commits se configura localmente para no afectar a otros repositorios del entorno de desarrollo.
 
 ## Estado actual
 
 Completado:
 
-- Ubicación independiente acordada dentro de los talleres de NAIS.
+- Repositorio independiente creado y vinculado con su remoto.
 - Repositorio Git local inicializado con rama `main`.
-- Repositorio remoto vacío vinculado a la cuenta GitHub acordada.
+- Documentación inicial publicada en `main`.
 - Identidad de commits configurada localmente.
-- README y reglas iniciales de exclusión preparados para revisión.
+- Permisos de los documentos normalizados y configuración local de Git revisada.
+- Sistema mínimo de project governance validado: 16 documentos Markdown sin incidencias y 2 pruebas de humo superadas.
 
 Pendiente:
 
-- Revisión, primer commit y publicación de esta inicialización.
-- Incorporación del sistema mínimo de instrucciones IA.
+- Revisión y commit del sistema mínimo de project governance para el trabajo asistido por IA.
 - Creación de la especificación inicial y las normas de evidencias.
 - Validación de la alternativa OCR y selección de herramientas.
 - Definición y ejecución del primer slice funcional.
 
-## Relación con NAIS
+## Project governance
 
-GymTimer Vision pertenece al área de [talleres del Ninja AI System](../README.md). Sus resultados podrán aportar aprendizajes y evidencias a
-NAIS, pero no se convertirán automáticamente en reglas o arquitectura común sin una revisión posterior.
-
-La documentación general del sistema se encuentra en el [README de NAIS](../../README.md).
+Las instrucciones públicas del repositorio describen el project governance y el development workflow necesarios para colaborar con un AI
+coding agent bajo supervisión humana. La coordinación externa y los documentos internos permanecen fuera del repositorio.
