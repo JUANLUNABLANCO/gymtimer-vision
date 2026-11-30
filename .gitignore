@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Generated builds and reports
+dist/
+build/
+coverage/
+
+# Private and sensitive material
+private/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, caches, and temporary files
+*.log
+.cache/
+.tmp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
