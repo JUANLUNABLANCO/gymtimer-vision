@@ -111,14 +111,14 @@ gymtimer-vision/
 └── dist/        # Salida generada de la aplicación
 ```
 
-La documentación inicial prevista incluye:
+La documentación inicial incluye:
 
-- `docs/project-specifications.md`: objetivos, alcance, requisitos, restricciones y decisiones pendientes.
-- `evidences/README.md`: reglas para registrar resultados, privacidad y trazabilidad.
+- [Especificación del proyecto](docs/project-specifications.md): objetivos, alcance, requisitos, restricciones y decisiones pendientes.
+- [Guía de evidencias](evidences/README.md): resultados esperados y obtenidos, privacidad, reproducibilidad y trazabilidad.
 - `private/`: encargo, instrucciones iniciales, material interno y documentación no publicable.
 - `private/youtube/`: material audiovisual local que pueda prepararse en el futuro.
 
-Estas rutas todavía no forman parte del repositorio y se crearán únicamente en las fases autorizadas.
+Las carpetas de código, pruebas y distribución se crearán únicamente cuando un slice autorizado las necesite.
 
 ## Instalación y ejecución
 
@@ -148,12 +148,12 @@ Completado:
 - Documentación inicial publicada en `main`.
 - Identidad de commits configurada localmente.
 - Permisos de los documentos normalizados y configuración local de Git revisada.
-- Sistema mínimo de project governance validado: 16 documentos Markdown sin incidencias y 2 pruebas de humo superadas.
+- Sistema mínimo de project governance validado y publicado en `main` mediante el commit `e203cee`: 16 documentos Markdown sin incidencias
+  y 2 pruebas de humo superadas.
 
 Pendiente:
 
-- Revisión y commit del sistema mínimo de project governance para el trabajo asistido por IA.
-- Creación de la especificación inicial y las normas de evidencias.
+- Validación, revisión y commit de la documentación inicial de la Fase 3.
 - Validación de la alternativa OCR y selección de herramientas.
 - Definición y ejecución del primer slice funcional.
 
