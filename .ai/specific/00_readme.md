@@ -2,7 +2,7 @@
 
 ## Estado
 
-Inicialización documental: en curso. Código funcional: pendiente.
+Preparación documental: completada. Código funcional: pendiente.
 
 ## Lectura selectiva
 
@@ -10,6 +10,11 @@ Inicialización documental: en curso. Código funcional: pendiente.
 - `02_architecture.md`: arquitectura propuesta y decisiones pendientes.
 - `03_tasks.md`: estado operativo y siguiente acción.
 - `05_project-workflows.md`: seis etapas y ciclo por slices.
+- `skills/README.md`: capacidades locales y sus condiciones de activación.
+- `catalogs/skills-catalog.md`: inventario canónico de skills específicas.
 
-Los detalles técnicos completos irán a `docs/`; no replicarlos aquí.
-La autorización del taller no equivale a autorización para cada cambio ni para publicar.
+Los detalles técnicos completos irán a `docs/`; no replicarlos aquí. La autorización del taller no equivale a autorización para cada cambio
+ni para publicar.
+
+El taller usa el perfil autónomo `standalone-workshop`: conserva una capa genérica local reducida, no crea memoria histórica por sesión y no
+recibe la sincronización genérica de los consumidores NAIS completos.

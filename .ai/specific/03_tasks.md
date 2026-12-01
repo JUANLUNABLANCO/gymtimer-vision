@@ -1,6 +1,6 @@
 # Estado operativo del taller
 
-**Estado:** preparación inicial completada; desarrollo funcional no iniciado.
+**Estado:** preparación inicial y gobierno local completados; desarrollo funcional no iniciado.
 
 ## Completado
 
@@ -14,15 +14,17 @@
 - Sistema mínimo de project governance publicado en `main` mediante el commit `e203cee`.
 - Especificación inicial y guía pública de evidencias preparadas.
 - Copias privadas autorizadas conservadas fuera del seguimiento de Git.
-- Documento de aprendizajes iniciales preparado para validación y publicación.
+- Documento de aprendizajes iniciales validado y publicado en `main` mediante el commit `c07be76`.
+- Encargo revisado aprobado como versión vigente el 2026-12-01, sin autorizar todavía la implementación.
+- Perfil autónomo registrado para conservar la capa genérica reducida y excluir el taller de la sincronización global.
+- Skill `to-vertical-slices` registrada localmente y preparada para el catálogo general de OLYMPUS.
 
 ## Siguiente paso
 
-- Validar y publicar el documento de aprendizajes iniciales.
-- Confirmar que `main` está limpia y presentar la propuesta del primer slice funcional sin implementarla.
+- Presentar el backlog y la definición verificable del primer slice funcional sin implementarlo.
 
 ## Pendientes
 
-- Revisar y aprobar el primer slice y sus criterios de aceptación.
+- Revisar y aprobar el backlog, el primer slice y sus criterios de aceptación antes de implementar.
 
 No actualizar este archivo con hechos no comprobados del repositorio local.
