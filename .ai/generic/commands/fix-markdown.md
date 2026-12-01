@@ -12,8 +12,16 @@ Desde la raíz del proyecto en WSL o Bash:
 bash .ai/scripts/validate_markdown/validate-markdown.sh <archivo.md> [otro.md]
 ```
 
-El script exige un `markdownlint-cli2` ya instalado, sin descargar paquetes automáticamente.
-Si falta, informar y solicitar aprobación antes de instalar nada.
+En WSL, el wrapper carga NVM y ejecuta el `markdownlint-cli2` compartido con Node.js `24.18.1` dentro de su propio proceso. No consulta la
+`.nvmrc` del proyecto ni modifica el Node del shell actual.
+
+Desde PowerShell, WSL conserva el directorio del proyecto:
+
+```powershell
+wsl.exe -d Ubuntu -- bash .ai/scripts/validate_markdown/validate-markdown.sh <archivo.md> [otro.md]
+```
+
+El flujo ordinario no descarga paquetes. Si falta WSL, NVM, Node o Markdownlint, informar del código `3`; no instalar nada sin aprobación.
 
 Corregir únicamente errores reales, respetando el contenido y enlaces. Volver a validar.
 No aplicar `--fix` ciegamente ni modificar originales históricos no autorizados.

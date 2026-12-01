@@ -1,7 +1,7 @@
 # Validación de Markdown
 
-El proyecto incluye el validador local `validate-markdown.py`.
-Requiere Python 3 y `markdownlint-cli2` instalado y accesible en `PATH`.
+El proyecto incluye el validador local `validate-markdown.py`. En WSL, su wrapper selecciona el runtime compartido de Node mediante NVM sin
+alterar el shell actual ni consultar la `.nvmrc` del proyecto.
 
 Desde la raíz del taller:
 
@@ -9,6 +9,13 @@ Desde la raíz del taller:
 bash .ai/scripts/validate_markdown/validate-markdown.sh README.md AGENTS.md
 ```
 
+Desde PowerShell:
+
+```powershell
+wsl.exe -d Ubuntu -- bash .ai/scripts/validate_markdown/validate-markdown.sh README.md AGENTS.md
+```
+
 Para más documentos, indicar sus rutas explícitamente; no pasar archivos privados ni históricos por defecto.
-El wrapper no descarga ni instala herramientas. Un fallo de dependencia no equivale a una validación correcta.
+El wrapper no descarga ni instala herramientas. Requiere Python 3, NVM, Node.js `24.18.1` y `markdownlint-cli2` `0.24.0` ya instalados en la
+distribución Ubuntu compartida. Un código `3` indica una dependencia ausente y no equivale a una validación correcta.
 La configuración del proyecto está en `.markdownlint.json`.
