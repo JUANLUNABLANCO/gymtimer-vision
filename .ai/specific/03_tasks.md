@@ -19,6 +19,7 @@
 - Perfil autónomo registrado para conservar la capa genérica reducida y excluir el taller de la sincronización global.
 - Skill `to-vertical-slices` registrada localmente y preparada para el catálogo general de OLYMPUS.
 - Responsabilidades documentales separadas y registro de inicialización reconstruido desde Git, GitHub y las fuentes locales.
+- Estrategia Git aprobada para publicar el backlog en `main` y desarrollar cada slice en `feature/NN-nombre-del-slice`.
 
 ## Siguiente paso
 

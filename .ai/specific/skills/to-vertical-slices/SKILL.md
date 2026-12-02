@@ -88,7 +88,8 @@ Si un criterio no puede verificarse, reformularlo o dejar la incertidumbre expre
 - Solicitar la autorización requerida antes de comenzar y antes de operaciones no cubiertas por ella.
 - Implementar en pasos pequeños, con un resultado verificable por paso.
 - El agente propone cambios y comandos; Ninja controla los comandos de terminal y los commits según las reglas vigentes.
-- Respetar la estrategia Git aprobada para el proyecto; para talleres puede ser `main` estable y una `feature/*` por slice.
+- Aplicar la [estrategia Git canónica](../../05_project-workflows.md#5-estrategia-git-para-backlog-y-slices): `main` estable y una rama
+  `feature/NN-nombre-del-slice` por slice.
 - Mantener el alcance del slice. Presentar cambios de alcance o nuevas dependencias para decisión humana.
 
 **Cierre:** la implementación propuesta está realizada dentro de las autorizaciones y puede someterse a pruebas.

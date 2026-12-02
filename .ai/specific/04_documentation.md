@@ -92,7 +92,8 @@ ZEUS propone el backlog mediante la skill `to-vertical-slices`.
 El Ninja revisa y aprueba su contenido antes de iniciar la implementación.
 
 Antes de esa aprobación, la propuesta se presenta para revisión y no se convierte automáticamente en `docs/backlog.md`. Una vez
-aprobada, el agente registra allí la versión acordada si la autorización vigente permite modificar archivos.
+aprobada, el agente registra allí la versión acordada directamente en `main` si la autorización vigente permite modificar archivos. La
+[estrategia Git](./05_project-workflows.md#5-estrategia-git-para-backlog-y-slices) determina la secuencia de publicación.
 
 `03_tasks.md` debe enlazar el backlog y reflejar su estado operativo sin reproducirlo.
 
@@ -146,7 +147,8 @@ Documentar detalladamente solo el slice en preparación o ejecución.
 Los slices futuros permanecen descritos brevemente en `docs/backlog.md`.
 
 El archivo del primer slice se crea solo después de aprobar el backlog y autorizar el paso a Story. Aprobar el backlog no autoriza a
-implementar código, crear una rama ni iniciar Pair.
+implementar código, crear una rama ni iniciar Pair. Tras autorizar Story, el documento se crea en la rama
+`feature/NN-nombre-del-slice` correspondiente.
 
 La documentación debe distinguir entre planificación, implementación realizada y resultados verificados.
 

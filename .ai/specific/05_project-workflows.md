@@ -1,7 +1,16 @@
-# Workflow — Recepción e inicialización de proyectos
+# Workflow — Recepción, preparación y desarrollo por slices
 
-Este workflow describe cómo recibir un encargo técnico y preparar el entorno antes de planificar funcionalidades o slices. El encargo
-concreto y las instrucciones vigentes prevalecen. Aplicar solo los pasos pertinentes al tipo de proyecto.
+Este workflow gobierna el recorrido supervisado del proyecto desde la recepción del encargo hasta el desarrollo funcional. Comprende:
+
+- La recepción del encargo.
+- La preparación e inicialización del proyecto.
+- La entrega a planificación funcional.
+- El registro del backlog aprobado.
+- La estrategia Git.
+- El desarrollo supervisado por slices.
+
+El encargo concreto y las instrucciones vigentes prevalecen. Aplicar solo los pasos pertinentes al tipo de proyecto y a la fase
+autorizada.
 
 ## 1. Recibir y revisar el encargo
 
@@ -50,6 +59,32 @@ aprobación.
 En proyectos existentes ya preparados, ir directamente a esta fase tras verificar el estado y las autorizaciones.
 
 Cierre: el agente presenta el siguiente trabajo propuesto y espera la autorización correspondiente.
+
+## 5. Estrategia Git para backlog y slices
+
+La propuesta inicial del backlog se revisa en conversación. No requiere rama ni crea archivos por sí sola.
+
+Después de que el Ninja apruebe el backlog y autorice su registro:
+
+1. Crear o actualizar `docs/backlog.md` directamente en `main`.
+2. Validar el documento y presentar el cambio para commit y push.
+3. Publicar el backlog aprobado en `main` solo con autorización expresa.
+4. Confirmar que `main` coincide con `origin/main` y que el working tree está limpio.
+
+No crear una rama específica para el backlog. `main` conserva la planificación aceptada y los slices ya integrados.
+
+Cuando el Ninja autorice pasar a Story para un slice:
+
+1. Crear desde el `main` actualizado una rama `feature/NN-nombre-del-slice`.
+2. Usar dos dígitos correlativos para `NN` y minúsculas con guiones para el nombre.
+3. Crear en esa rama `docs/development/slices/NN-nombre-del-slice.md`.
+4. Mantener en la misma rama la definición, implementación, pruebas y evidencias autorizadas del slice.
+5. Solicitar aprobación separada antes de cada commit, push e integración.
+6. Integrar en `main` solo después de verificar los criterios y recibir la aceptación expresa del Ninja.
+7. Crear la rama del siguiente slice desde el nuevo `main`, nunca desde la rama anterior.
+
+Ejemplos válidos: `feature/01-ocr-local`, `feature/02-emom-interpreter` y `feature/03-integration-validation` si esos slices y nombres son
+aprobados. No usar `slice_01/feature/*`, ramas `develop` ni una jerarquía Git adicional.
 
 ## Regla transversal
 

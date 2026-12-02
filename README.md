@@ -76,7 +76,7 @@ El trabajo se dividirá en pocos slices verticales con valor observable. Cada sl
 - Objetivo y exclusiones.
 - Criterios de aceptación.
 - Archivos y capas afectados.
-- Rama `feature/*` propia.
+- Rama `feature/NN-nombre-del-slice` propia.
 - Pruebas y evidencias.
 - Revisión y aceptación expresa antes de iniciar el siguiente slice.
 
@@ -134,10 +134,13 @@ No debe interpretarse la ausencia actual de comandos como una instalación incom
 El proyecto utiliza un repositorio independiente y una estrategia sencilla:
 
 - `main` contiene únicamente versiones revisadas y aceptadas.
-- Cada slice funcional se desarrolla en una rama `feature/*`.
+- El backlog aprobado se publica directamente en `main`, sin una rama específica.
+- Cada slice funcional se desarrolla en una rama `feature/NN-nombre-del-slice` creada desde el `main` actualizado.
 - No se utiliza una rama `develop` ni Git Flow completo.
 - La integración en `main` requiere aceptación expresa del human supervisor.
 - Los commits y el `push` también requieren autorización.
+- El procedimiento completo está en la
+  [estrategia Git del workflow](.ai/specific/05_project-workflows.md#5-estrategia-git-para-backlog-y-slices).
 
 La identidad de los commits se configura localmente para no afectar a otros repositorios del entorno de desarrollo.
 

@@ -123,13 +123,17 @@ Idea → Backlog → Story → Pair → Verificación → Registro
 ```
 
 - El backlog contendrá pocos slices verticales con valor observable.
+- El backlog aprobado se registrará en `main` antes de crear la rama del primer slice; no se utilizará una rama exclusiva para el backlog.
 - Solo se refinará el siguiente slice.
 - Cada slice tendrá objetivo, exclusiones, criterios de aceptación, archivos afectados, pruebas y evidencias.
-- Cada slice funcional utilizará una rama `feature/*` creada desde `main`.
+- Cada slice funcional utilizará una rama `feature/NN-nombre-del-slice` creada desde el `main` actualizado.
 - El AI coding agent implementará y explicará en pasos pequeños.
 - El human supervisor ejecutará los comandos de terminal y controlará commits, push e integración.
 - Ningún slice se cerrará ni se iniciará el siguiente sin aceptación expresa.
 - TDD se utilizará cuando aporte valor, no como una ceremonia obligatoria.
+
+La secuencia operativa completa se define en la
+[estrategia Git del workflow](../.ai/specific/05_project-workflows.md#5-estrategia-git-para-backlog-y-slices).
 
 ## Criterios mínimos de aceptación
 
