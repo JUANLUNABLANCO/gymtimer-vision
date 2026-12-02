@@ -1,6 +1,6 @@
 # Estado operativo del taller
 
-**Estado:** preparación inicial y gobierno local completados; desarrollo funcional no iniciado.
+**Estado:** Story de `01-ocr-local` aprobada; Pair e implementación funcional no iniciados.
 
 ## Completado
 
@@ -21,14 +21,19 @@
 - Responsabilidades documentales separadas y registro de inicialización reconstruido desde Git, GitHub y las fuentes locales.
 - Estrategia Git aprobada para publicar el backlog en `main` y desarrollar cada slice en `feature/NN-nombre-del-slice`.
 - [Backlog funcional](../../docs/backlog.md) aprobado por el Ninja el 2026-12-02.
+- Paso a Story autorizado y rama `feature/01-ocr-local` creada desde `main` actualizado.
+- Vite, TypeScript, Vitest, Tesseract.js para evaluación, un solo worker y recursos OCR desde el mismo origen aprobados el 2026-12-03.
+- Propuesta técnica previa a instalación aceptada el 2026-12-03 con OCR LSTM-only y recursos regenerables no versionados.
+- Idioma inicial `eng` y dependencia `@tesseract.js-data/eng@1.0.0` aprobados para `01-ocr-local` el 2026-12-03.
+- Story de `01-ocr-local` aprobada por el Ninja el 2026-12-03, sin autorizar Pair ni adoptar definitivamente Tesseract.js.
 
 ## Siguiente paso
 
-- Solicitar autorización para pasar a Story con `01-ocr-local`.
+- Confirmar muestras, dispositivo y acceso móvil antes de solicitar autorización separada para Pair e instalación.
 
 ## Pendientes
 
-- Autorizar separadamente el paso a Story con `01-ocr-local`.
-- Crear posteriormente la rama del primer slice desde `main` limpio y actualizado.
+- Confirmar las muestras autorizadas, el dispositivo y el acceso móvil.
+- Autorizar separadamente Pair, dependencias, implementación, pruebas y evidencias.
 
 No actualizar este archivo con hechos no comprobados del repositorio local.
