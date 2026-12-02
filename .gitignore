@@ -12,6 +12,7 @@ __pycache__/
 
 # Private and sensitive material
 private/
+structure.md
 .env
 .env.*
 !.env.example

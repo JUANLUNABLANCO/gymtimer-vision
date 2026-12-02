@@ -7,8 +7,9 @@ Punto de entrada para agentes que trabajan en este taller.
 1. Leer `.ai/generic/00_readme.md` y aplicar solo las reglas pertinentes.
 2. Leer `.ai/specific/00_readme.md` y cargar solo el contexto de la tarea.
 3. Consultar el workflow del taller y la skill `to-vertical-slices` antes de planificar, implementar o cerrar un slice.
-4. Leer `.ai/generic/02_memory.md` si hay que retomar trabajo de otra sesión.
-5. No buscar ni copiar automáticamente instrucciones privadas de otros proyectos.
+4. Consultar `.ai/specific/04_documentation.md` antes de crear o actualizar planificación, desarrollo o evidencias.
+5. Leer `.ai/generic/02_memory.md` si hay que retomar trabajo de otra sesión.
+6. No buscar ni copiar automáticamente instrucciones privadas de otros proyectos.
 
 ## Autoridad y alcance
 

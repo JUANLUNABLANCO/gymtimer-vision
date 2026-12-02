@@ -13,7 +13,7 @@ Este documento recoge aprendizajes consolidados, no el historial detallado de ej
 La información se distribuye de la siguiente manera:
 
 - `docs/lessons-learned.md`: aprendizajes consolidados del proyecto.
-- `docs/slices/`: ejecución, decisiones, incidencias y soluciones de cada slice.
+- `docs/development/slices/`: ejecución, decisiones, incidencias y soluciones de cada slice.
 - `evidences/`: resultados verificables que respaldan o contradicen las conclusiones.
 - `README.md`: presentación y enlaces a la documentación, sin duplicar contenido.
 - `.ai/specific/03_tasks.md`: estado operativo y próximas acciones.
@@ -113,7 +113,7 @@ La continuidad se mantiene utilizando los documentos existentes.
 
 - `README.md` explica la identidad y situación general del proyecto.
 - `.ai/specific/03_tasks.md` identifica el estado operativo y el siguiente trabajo.
-- `docs/slices/` conserva la evolución y los resultados de cada implementación.
+- `docs/development/slices/` conserva la evolución y los resultados de cada implementación.
 - `docs/lessons-learned.md` concentra los aprendizajes consolidados.
 - `evidences/` conserva los resultados verificables.
 
@@ -155,7 +155,7 @@ No generar automáticamente un documento por cada día de trabajo.
 
 - Los documentos originales conservan el encargo y su contexto histórico.
 - Las nuevas instrucciones deben contener únicamente cambios, objetivos o autorizaciones relevantes.
-- El seguimiento ordinario corresponde a `.ai/specific/03_tasks.md` y `docs/slices/`.
+- El seguimiento ordinario corresponde a `.ai/specific/03_tasks.md` y `docs/development/slices/`.
 - No repetir en cada sesión las reglas que ya están definidas en `AGENTS.md` y `.ai/`.
 
 **Conclusión:** separar las instrucciones históricas del estado operativo evita duplicaciones y contradicciones.

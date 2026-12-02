@@ -18,13 +18,16 @@
 - Encargo revisado aprobado como versión vigente el 2026-12-01, sin autorizar todavía la implementación.
 - Perfil autónomo registrado para conservar la capa genérica reducida y excluir el taller de la sincronización global.
 - Skill `to-vertical-slices` registrada localmente y preparada para el catálogo general de OLYMPUS.
+- Responsabilidades documentales separadas y registro de inicialización reconstruido desde Git, GitHub y las fuentes locales.
 
 ## Siguiente paso
 
-- Presentar el backlog y la definición verificable del primer slice funcional sin implementarlo.
+- Aplicar la instrucción vigente para proponer el backlog y recomendar el primer slice en la respuesta, sin modificar archivos.
 
 ## Pendientes
 
-- Revisar y aprobar el backlog, el primer slice y sus criterios de aceptación antes de implementar.
+- Revisar y aprobar la propuesta de backlog.
+- Tras esa aprobación, registrar el backlog en `docs/backlog.md` y solicitar autorización para pasar a Story.
+- Crear y desarrollar únicamente el documento del primer slice autorizado antes de implementar código.
 
 No actualizar este archivo con hechos no comprobados del repositorio local.

@@ -27,8 +27,9 @@ Antes de proponer un plan:
 
 1. Leer el encargo vigente y separar decisiones aprobadas, hipótesis y asuntos pendientes.
 2. Consultar las reglas de autoridad y documentación aplicables de `AGENTS.md` y `.ai/`.
-3. Revisar la arquitectura, el código y el estado de tareas **solo en la medida necesaria**.
-4. Confirmar si la preparación del proyecto ya está aceptada. Si no lo está, volver al workflow de inicialización.
+3. Consultar la [organización documental](../../04_documentation.md) antes de proponer o crear documentos.
+4. Revisar la arquitectura, el código y el estado de tareas **solo en la medida necesaria**.
+5. Confirmar si la preparación del proyecto ya está aceptada. Si no lo está, volver al workflow de inicialización.
 
 La skill **no requiere** gestor de tickets, servicio externo, plantilla adicional ni configuración propia. Usar las herramientas ya
 existentes del proyecto.
@@ -104,6 +105,7 @@ Si un criterio no puede verificarse, reformularlo o dejar la incertidumbre expre
 
 ### 6. Registro — Dejar continuidad sin duplicaciones
 
+- Aplicar la [organización documental](../../04_documentation.md) y sus puertas de aprobación.
 - Actualizar el estado del trabajo y la siguiente acción en el archivo de tareas vigente.
 - Registrar decisiones y problemas técnicos en el documento del slice, si existe.
 - Guardar evidencias reproducibles en la ubicación acordada.

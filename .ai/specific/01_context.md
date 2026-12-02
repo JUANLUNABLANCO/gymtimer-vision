@@ -14,7 +14,8 @@
 - El código, las pruebas y las evidencias públicas vivirán en sus carpetas cuando se apruebe la estructura.
 - El material privado de coordinación y los recursos audiovisuales no se publicarán en GitHub.
 
-## Antes de empezar
+## Antes de continuar
 
-Confirmar con el human supervisor la ruta del proyecto, el repositorio Git autorizado, las fotografías y el primer slice.
-No elegir ni crear silenciosamente infraestructura ni estructuras adicionales.
+Reconstruir el estado desde Git, `03_tasks.md` y la instrucción vigente. No reabrir decisiones ya comprobadas sobre la ubicación o el
+repositorio. Antes de implementar, confirmar el backlog, el slice activo, las fotografías autorizadas y los datos reales del dispositivo.
+No elegir ni crear silenciosamente infraestructura, dependencias ni estructuras adicionales.

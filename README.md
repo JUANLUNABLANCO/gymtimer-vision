@@ -114,6 +114,7 @@ gymtimer-vision/
 La documentación inicial incluye:
 
 - [Especificación del proyecto](docs/project-specifications.md): objetivos, alcance, requisitos, restricciones y decisiones pendientes.
+- [Inicialización del proyecto](docs/development/01_project-initialization.md): preparación, Git, gobierno y verificaciones realizadas.
 - [Guía de evidencias](evidences/README.md): resultados esperados y obtenidos, privacidad, reproducibilidad y trazabilidad.
 - [Aprendizajes del proyecto](docs/lessons-learned.md): conclusiones técnicas y metodológicas consolidadas.
 - `private/`: encargo, instrucciones iniciales, material interno y documentación no publicable.
@@ -152,11 +153,14 @@ Completado:
 - Sistema mínimo de project governance validado y publicado en `main` mediante el commit `e203cee`: 16 documentos Markdown sin incidencias
   y 2 pruebas de humo superadas.
 - Especificación inicial y guía de evidencias validadas y publicadas en `main`.
+- Perfil autónomo, workflow por slices y validador reproducible publicados en `main` hasta el commit `dec3a66`.
+- Responsabilidades documentales definidas y preparación histórica reconstruida localmente.
 
 Pendiente:
 
 - Validación de la alternativa OCR y selección de herramientas.
-- Definición y ejecución del primer slice funcional.
+- Propuesta y aprobación del backlog funcional.
+- Definición y ejecución posterior del primer slice autorizado.
 
 ## Project governance
 

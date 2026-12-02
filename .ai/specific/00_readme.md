@@ -9,6 +9,7 @@ Preparación documental: completada. Código funcional: pendiente.
 - `01_context.md`: finalidad y restricciones.
 - `02_architecture.md`: arquitectura propuesta y decisiones pendientes.
 - `03_tasks.md`: estado operativo y siguiente acción.
+- `04_documentation.md`: responsabilidades, ubicaciones y secuencia de creación de documentos.
 - `05_project-workflows.md`: seis etapas y ciclo por slices.
 - `skills/README.md`: capacidades locales y sus condiciones de activación.
 - `catalogs/skills-catalog.md`: inventario canónico de skills específicas.

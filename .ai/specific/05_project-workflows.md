@@ -32,7 +32,8 @@ Cierre: propuesta de estructura, Git y adaptación de IA revisada y aprobada por
 2. Preparar Git local y remoto en la cuenta confirmada; verificar identidad de autor y destino.
 3. Crear o adaptar README.md y .gitignore, y presentar el primer commit coherente.
 4. Integrar o revisar AGENTS.md y .ai/, conservando las reglas genéricas aplicables y concretando la capa específica.
-5. Incorporar especificaciones, encargo, documentación y espacios de evidencia acordados; separar lo público de lo privado.
+5. Consultar la [organización documental](./04_documentation.md) e incorporar únicamente las especificaciones, el encargo, la
+   documentación y los espacios de evidencia acordados; separar lo público de lo privado.
 6. Verificar formato Markdown, enlaces, estado Git y archivos que se publicarían. Para cada comando, indicar directorio, finalidad,
    resultado esperado y riesgo relevante. Ninja ejecuta los comandos de terminal y controla commits, pushes e integraciones según lo
    acordado. Las fases y commits se ajustan al proyecto; los tres commits de GymTimer Vision son un ejemplo, no una obligación universal.
@@ -43,6 +44,8 @@ Cierre: estructura y configuración verificadas, con evidencias del estado y apr
 
 Una vez aceptada la inicialización, consultar [to-vertical-slices](./skills/to-vertical-slices/SKILL.md) cuando se solicite descomponer el
 encargo, planificar features, historias o slices, o ejecutar un slice autorizado.
+Registrar cada resultado en la ubicación definida por la [organización documental](./04_documentation.md), respetando sus puertas de
+aprobación.
 
 En proyectos existentes ya preparados, ir directamente a esta fase tras verificar el estado y las autorizaciones.
 
