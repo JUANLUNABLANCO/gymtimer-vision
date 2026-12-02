@@ -89,8 +89,10 @@ El historial de `main` publicado en GitHub contiene esta secuencia:
 - `48b41f1`, 2026-12-01: perfil autónomo, identidad y workflow por slices.
 - `8ff5c5c`, 2026-12-01: validación Markdown reproducible desde WSL.
 - `dec3a66`, 2026-12-01: command supervisado de descubrimiento de skills.
+- `780c788`, 2026-12-02: organización documental, routers actualizados y registro de inicialización.
 
-El remoto público y la rama local coincidían en `dec3a66` al comenzar la revisión documental del 2026-12-02.
+El remoto público y la rama local coincidían en `dec3a66` al comenzar la revisión documental del 2026-12-02. La revisión terminó con
+`780c788` publicado en `main` y el working tree limpio.
 
 ## Problemas y soluciones
 
