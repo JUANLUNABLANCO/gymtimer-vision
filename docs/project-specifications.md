@@ -199,11 +199,11 @@ No se implementarán:
 - Forma de servir la aplicación al teléfono.
 - Fotografías autorizadas y política de conservación de cada muestra.
 - Versiones reales del teléfono, sistema operativo y Chrome.
-- Plan definitivo de slices verticales.
 
 Ninguna de estas decisiones pendientes autoriza por sí sola a crear dependencias, código o infraestructura.
 
 ## Referencias públicas
 
 - [Visión general del proyecto](../README.md)
+- [Backlog funcional](backlog.md)
 - [Registro y conservación de evidencias](../evidences/README.md)

@@ -158,11 +158,11 @@ Completado:
 - Especificación inicial y guía de evidencias validadas y publicadas en `main`.
 - Perfil autónomo, workflow por slices y validador reproducible publicados en `main` hasta el commit `dec3a66`.
 - Responsabilidades documentales definidas y preparación histórica reconstruida localmente.
+- [Backlog funcional](docs/backlog.md) aprobado por el human supervisor el 2026-12-02.
 
 Pendiente:
 
 - Validación de la alternativa OCR y selección de herramientas.
-- Propuesta y aprobación del backlog funcional.
 - Definición y ejecución posterior del primer slice autorizado.
 
 ## Project governance

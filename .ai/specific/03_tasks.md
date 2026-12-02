@@ -20,15 +20,15 @@
 - Skill `to-vertical-slices` registrada localmente y preparada para el catálogo general de OLYMPUS.
 - Responsabilidades documentales separadas y registro de inicialización reconstruido desde Git, GitHub y las fuentes locales.
 - Estrategia Git aprobada para publicar el backlog en `main` y desarrollar cada slice en `feature/NN-nombre-del-slice`.
+- [Backlog funcional](../../docs/backlog.md) aprobado por el Ninja el 2026-12-02.
 
 ## Siguiente paso
 
-- Aplicar la instrucción vigente para proponer el backlog y recomendar el primer slice en la respuesta, sin modificar archivos.
+- Solicitar autorización para pasar a Story con `01-ocr-local`.
 
 ## Pendientes
 
-- Revisar y aprobar la propuesta de backlog.
-- Tras esa aprobación, registrar el backlog en `docs/backlog.md` y solicitar autorización para pasar a Story.
-- Crear y desarrollar únicamente el documento del primer slice autorizado antes de implementar código.
+- Autorizar separadamente el paso a Story con `01-ocr-local`.
+- Crear posteriormente la rama del primer slice desde `main` limpio y actualizado.
 
 No actualizar este archivo con hechos no comprobados del repositorio local.
