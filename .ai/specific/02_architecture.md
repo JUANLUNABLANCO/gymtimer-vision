@@ -13,4 +13,5 @@ Fotografía seleccionada en Chrome móvil → OCR local → texto → intérpret
 - Separar OCR probabilístico, reglas deterministas y contrato JSON.
 
 La estructura del código, las herramientas de build y el contrato JSON se concretan por slice autorizado.
-La especificación funcional canónica se conserva en [`docs/project-specifications.md`](../../docs/project-specifications.md).
+La especificación funcional canónica se conserva en
+[`docs/01_Gobernance/01_project-specifications.md`](../../docs/01_Gobernance/01_project-specifications.md).

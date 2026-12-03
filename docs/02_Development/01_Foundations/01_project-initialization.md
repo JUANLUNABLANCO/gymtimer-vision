@@ -50,16 +50,16 @@ Se incorporaron `AGENTS.md` y una capa `.ai/` local con:
 - Convenciones y validador de Markdown.
 - Skill `to-vertical-slices` para Idea, Backlog, Story, Pair, Verificación y Registro.
 
-Posteriormente se formalizó el perfil `standalone-workshop`. El taller conserva su capa genérica reducida, no recibe la sincronización de los
-consumidores NAIS completos y no crea memorias diarias por rutina.
+Posteriormente se formalizó el perfil `standalone-workshop`. El taller conserva su capa genérica reducida, no recibe la sincronización de
+los consumidores NAIS completos y no crea memorias diarias por rutina.
 
 ### Especificaciones, evidencias y continuidad
 
 Se crearon:
 
-- `docs/project-specifications.md` como fuente funcional canónica.
+- `docs/01_Gobernance/01_project-specifications.md` como fuente funcional canónica.
 - `evidences/README.md` para resultados reproducibles, privacidad y trazabilidad.
-- `docs/lessons-learned.md` para aprendizajes consolidados.
+- `docs/03_Learnings_Conclusions/01_lessons-learned.md` para aprendizajes consolidados.
 - `.ai/specific/03_tasks.md` como punto de continuidad operativa.
 - Copias locales de encargos e instrucciones en `private/`, excluidas de Git.
 
@@ -133,13 +133,14 @@ sustituye las validaciones que correspondan a cambios futuros.
 
 La preparación y el gobierno local están completados. El desarrollo funcional no ha comenzado y no existe un backlog aprobado.
 
-El siguiente paso es aplicar `to-vertical-slices` para proponer pocos slices verticales y recomendar el primero. La propuesta debe revisarse
-antes de crear `docs/backlog.md`. El documento detallado del primer slice solo se crea después de aprobar el backlog y autorizar el paso a
-Story. Ninguna de esas aprobaciones autoriza por sí sola la implementación, la creación de ramas, los commits o la publicación.
+El siguiente paso es aplicar `to-vertical-slices` para proponer pocos slices verticales y recomendar el primero. La propuesta debe
+revisarse antes de crear `docs/01_Gobernance/02_backlog.md`. El documento detallado del primer slice solo se crea después de aprobar el
+backlog y autorizar el paso a Story. Ninguna de esas aprobaciones autoriza por sí sola la implementación, la creación de ramas, los commits
+o la publicación.
 
 ## Referencias
 
-- [Visión general](../../README.md)
-- [Especificación funcional](../project-specifications.md)
-- [Aprendizajes](../lessons-learned.md)
-- [Guía de evidencias](../../evidences/README.md)
+- [Visión general](../../../README.md)
+- [Especificación funcional](../../01_Gobernance/01_project-specifications.md)
+- [Aprendizajes](../../03_Learnings_Conclusions/01_lessons-learned.md)
+- [Guía de evidencias](../../../evidences/README.md)

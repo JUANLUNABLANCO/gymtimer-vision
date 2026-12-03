@@ -133,7 +133,7 @@ Idea → Backlog → Story → Pair → Verificación → Registro
 - TDD se utilizará cuando aporte valor, no como una ceremonia obligatoria.
 
 La secuencia operativa completa se define en la
-[estrategia Git del workflow](../.ai/specific/05_project-workflows.md#5-estrategia-git-para-backlog-y-slices).
+[estrategia Git del workflow](../../.ai/specific/05_project-workflows.md#5-estrategia-git-para-backlog-y-slices).
 
 ## Criterios mínimos de aceptación
 
@@ -204,6 +204,6 @@ Ninguna de estas decisiones pendientes autoriza por sí sola a crear dependencia
 
 ## Referencias públicas
 
-- [Visión general del proyecto](../README.md)
-- [Backlog funcional](backlog.md)
-- [Registro y conservación de evidencias](../evidences/README.md)
+- [Visión general del proyecto](../../README.md)
+- [Backlog funcional](02_backlog.md)
+- [Registro y conservación de evidencias](../../evidences/README.md)

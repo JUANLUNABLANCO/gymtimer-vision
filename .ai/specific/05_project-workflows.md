@@ -66,7 +66,7 @@ La propuesta inicial del backlog se revisa en conversación. No requiere rama ni
 
 Después de que el Ninja apruebe el backlog y autorice su registro:
 
-1. Crear o actualizar `docs/backlog.md` directamente en `main`.
+1. Crear o actualizar `docs/01_Gobernance/02_backlog.md` directamente en `main`.
 2. Validar el documento y presentar el cambio para commit y push.
 3. Publicar el backlog aprobado en `main` solo con autorización expresa.
 4. Confirmar que `main` coincide con `origin/main` y que el working tree está limpio.
@@ -77,7 +77,7 @@ Cuando el Ninja autorice pasar a Story para un slice:
 
 1. Crear desde el `main` actualizado una rama `feature/NN-nombre-del-slice`.
 2. Usar dos dígitos correlativos para `NN` y minúsculas con guiones para el nombre.
-3. Crear en esa rama `docs/development/slices/NN-nombre-del-slice.md`.
+3. Crear en esa rama `docs/02_Development/02_Slices/NN-nombre-del-slice.md`.
 4. Mantener en la misma rama la definición, implementación, pruebas y evidencias autorizadas del slice.
 5. Solicitar aprobación separada antes de cada commit, push e integración.
 6. Integrar en `main` solo después de verificar los criterios y recibir la aceptación expresa del Ninja.

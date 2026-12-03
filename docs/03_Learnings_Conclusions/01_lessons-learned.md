@@ -12,8 +12,8 @@ Este documento recoge aprendizajes consolidados, no el historial detallado de ej
 
 La información se distribuye de la siguiente manera:
 
-- `docs/lessons-learned.md`: aprendizajes consolidados del proyecto.
-- `docs/development/slices/`: ejecución, decisiones, incidencias y soluciones de cada slice.
+- `docs/03_Learnings_Conclusions/01_lessons-learned.md`: aprendizajes consolidados del proyecto.
+- `docs/02_Development/02_Slices/`: ejecución, decisiones, incidencias y soluciones de cada slice.
 - `evidences/`: resultados verificables que respaldan o contradicen las conclusiones.
 - `README.md`: presentación y enlaces a la documentación, sin duplicar contenido.
 - `.ai/specific/03_tasks.md`: estado operativo y próximas acciones.
@@ -113,8 +113,8 @@ La continuidad se mantiene utilizando los documentos existentes.
 
 - `README.md` explica la identidad y situación general del proyecto.
 - `.ai/specific/03_tasks.md` identifica el estado operativo y el siguiente trabajo.
-- `docs/development/slices/` conserva la evolución y los resultados de cada implementación.
-- `docs/lessons-learned.md` concentra los aprendizajes consolidados.
+- `docs/02_Development/02_Slices/` conserva la evolución y los resultados de cada implementación.
+- `docs/03_Learnings_Conclusions/01_lessons-learned.md` concentra los aprendizajes consolidados.
 - `evidences/` conserva los resultados verificables.
 
 **Conclusión:** un agente no necesita duplicar toda la información para recuperar el contexto; necesita localizar las fuentes adecuadas.
@@ -155,7 +155,7 @@ No generar automáticamente un documento por cada día de trabajo.
 
 - Los documentos originales conservan el encargo y su contexto histórico.
 - Las nuevas instrucciones deben contener únicamente cambios, objetivos o autorizaciones relevantes.
-- El seguimiento ordinario corresponde a `.ai/specific/03_tasks.md` y `docs/development/slices/`.
+- El seguimiento ordinario corresponde a `.ai/specific/03_tasks.md` y `docs/02_Development/02_Slices/`.
 - No repetir en cada sesión las reglas que ya están definidas en `AGENTS.md` y `.ai/`.
 
 **Conclusión:** separar las instrucciones históricas del estado operativo evita duplicaciones y contradicciones.
@@ -184,6 +184,47 @@ Es necesario distinguir dos capas:
 La metodología todavía no se ha validado mediante la ejecución completa de un slice funcional.
 
 **Conclusión:** tratar la estructura actual como candidata reutilizable, no como una plantilla definitiva.
+
+---
+
+## Organización documental estandarizada de proyectos
+
+**Reutilizable:** Sí
+
+### Contexto
+
+La documentación de GymTimer Vision se reorganizó para que cada tipo de información tenga una ubicación predecible y una ruta de navegación
+explícita.
+
+### Aprendizaje
+
+Una estructura documental pequeña resulta más fácil de mantener cuando separa gobierno, desarrollo y aprendizaje mediante carpetas
+numeradas. Cada carpeta conserva una responsabilidad concreta y utiliza un `README.md` como índice con enlaces relativos.
+
+Las instrucciones del agente permanecen en `.ai/`, la documentación pública en `docs/`, los materiales internos en `private/` y los
+resultados verificables en `evidences/`. En este taller, `.ai/specific/04_documentation.md` define la ubicación canónica y enlaza el índice
+principal `docs/README.md`.
+
+### Cuándo usar
+
+Es aplicable cuando un proyecto acumula documentación de gobierno, construcción y aprendizaje que debe poder localizarse sin conocer su
+historial previo.
+
+### Cómo usar
+
+1. Definir una responsabilidad por carpeta y documento.
+2. Numerar carpetas y archivos cuando el orden de lectura sea relevante.
+3. Utilizar preferentemente NN_Nombre_Carpeta/ para directorios y NN_nombre-documento.md para archivos ordenados, respetando las
+   convenciones particulares de cada proyecto.
+4. Mantener un `README.md` breve en cada carpeta como índice de su contenido real.
+5. Utilizar enlaces relativos y validarlos después de cada movimiento o renombrado.
+6. Conservar en las instrucciones del proyecto el mapa canónico de responsabilidades documentales.
+
+### Observaciones
+
+La separación entre `.ai/`, `docs/`, `private/` y `evidences/` es una convención generalizable. Los nombres concretos de las carpetas
+internas, el backlog, las decisiones OCR y los documentos de slices pertenecen a GymTimer Vision. `Reutilizable: Sí` identifica este
+aprendizaje como candidato para otros proyectos, pero no lo convierte automáticamente en una regla global.
 
 ---
 
@@ -222,8 +263,8 @@ No se considera validada ninguna capacidad de OCR hasta disponer de pruebas y re
 
 ## 5. Referencias
 
-- [Presentación del proyecto](../README.md)
-- [Especificaciones del proyecto](project-specifications.md)
-- [Índice de evidencias](../evidences/README.md)
+- [Presentación del proyecto](../../README.md)
+- [Especificaciones del proyecto](../01_Gobernance/01_project-specifications.md)
+- [Índice de evidencias](../../evidences/README.md)
 
 Las referencias a los documentos de cada slice se incorporarán cuando existan.

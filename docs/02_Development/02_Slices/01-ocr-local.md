@@ -49,7 +49,7 @@ La salida de este slice es texto OCR sin interpretación EMOM ni generación de 
 - Tratamiento básico de ausencia de imagen, formato no soportado, resultado vacío y fallo del motor.
 - Pruebas aisladas de la lógica controlable sin depender de la precisión real del OCR.
 - Verificación manual en móvil, privacidad observable y mediciones reproducibles.
-- Decisión documentada de adoptar o descartar el candidato OCR según los resultados observados.
+- Propuesta documentada de adoptar o descartar el candidato OCR según los resultados observados, pendiente de decisión del Ninja.
 
 ## Alcance excluido
 
@@ -78,8 +78,8 @@ La salida de este slice es texto OCR sin interpretación EMOM ni generación de 
 ### Decisiones técnicas aprobadas el 2026-12-03
 
 - **Candidato OCR:** evaluar Tesseract.js mediante un único worker y una fotografía cada vez. Utilizar explícitamente `OEM.LSTM_ONLY`,
-  `legacyCore: false` y `legacyLang: false`. Adoptarlo o descartarlo al cerrar el slice según la ejecución móvil, el texto obtenido, la
-  privacidad y los recursos consumidos.
+  `legacyCore: false` y `legacyLang: false`. Al cerrar el slice, presentar los resultados y una recomendación para que el Ninja decida si
+  lo adopta, descarta o sustituye.
 - **Build y desarrollo:** utilizar Vite con configuración equivalente a `vanilla-ts`, sin framework de interfaz.
 - **TypeScript:** activar comprobación estricta y ejecutar el type-check mediante un comando separado del servidor y del build de Vite.
 - **Pruebas:** utilizar Vitest para la lógica TypeScript y dobles del adaptador OCR. Las pruebas simuladas no sustituyen la comprobación del
@@ -91,6 +91,20 @@ La salida de este slice es texto OCR sin interpretación EMOM ni generación de 
 
 Tesseract.js ofrece una API de navegador basada en workers y WebAssembly. Su configuración por defecto puede descargar componentes y datos
 de idioma desde ubicaciones externas; por eso las rutas de esos recursos forman parte de la decisión de privacidad del slice.
+
+### Criterios mínimos para decidir la adopción
+
+La evaluación debe aportar resultados reproducibles sobre:
+
+1. Precisión suficiente con fotografías reales autorizadas y sus transcripciones esperadas.
+2. Rendimiento aceptable en el móvil de referencia, separando inicialización y tiempo de OCR.
+3. Compatibilidad con la versión real de Chrome móvil utilizada.
+4. Consumo de memoria que permita un funcionamiento estable, o una limitación documentada si no puede medirse con fiabilidad.
+5. Procesamiento local sin transmitir las fotografías ni su contenido al exterior.
+
+No se han aprobado umbrales numéricos para precisión, rendimiento o memoria. Si los resultados son insuficientes, se presentarán las
+evidencias, las limitaciones y las alternativas antes de continuar. Solo el Ninja puede autorizar la adopción, el descarte o la sustitución
+del motor OCR.
 
 ### Información necesaria antes de Pair
 
@@ -140,8 +154,8 @@ depender de ese resultado.
 - **CA-11 — Rendimiento observado:** se registran tamaño de descarga, tiempo de inicialización y tiempo de OCR. La memoria se registra si el
   entorno ofrece una medición fiable; en caso contrario se documenta la limitación.
 - **CA-12 — Verificación técnica:** las pruebas automáticas aprobadas, la comprobación de tipos y el build terminan correctamente.
-- **CA-13 — Decisión del candidato:** el cierre indica si el candidato OCR se adopta o se descarta y relaciona la decisión con las pruebas
-  y evidencias disponibles.
+- **CA-13 — Decisión del candidato:** ZEUS presenta los resultados, las limitaciones y su recomendación sobre adoptar o descartar
+  el candidato OCR; el Ninja aprueba expresamente la decisión final antes de continuar con el siguiente slice.
 
 ## Estrategia de pruebas
 
@@ -244,11 +258,11 @@ equivalentes a `vanilla-ts`, preservando la documentación y configuración exis
 
 ### Comandos exactos propuestos
 
-Estos comandos no están autorizados todavía. Presuponen que Pair ha creado y presentado previamente el `package.json` mínimo.
+Estos comandos se ejecutarían desde la raíz del proyecto en WSL y no están autorizados todavía. Presuponen que Pair ha creado y presentado
+previamente el `package.json` mínimo.
 
 ```bash
-cd "/mnt/e/__OLYMPUS__/01_WISDOM_TEMPLE/02_NINJA_AI_SYSTEM/02_WORKSHOPS/04_gymtimer-vision"
-source "/home/johnmoon71/.nvm/nvm.sh"
+source "$HOME/.nvm/nvm.sh"
 nvm exec --silent 24.18.1 npm install --save-exact \
   tesseract.js@7.0.0 \
   tesseract.js-core@7.0.0
@@ -296,8 +310,8 @@ createWorker('eng', OEM.LSTM_ONLY, {
 })
 ```
 
-`OEM.LSTM_ONLY` selecciona el motor LSTM. Los flags `legacyCore: false` y `legacyLang: false` impiden solicitar soporte Legacy. Esta decisión
-justifica copiar solo las variantes LSTM normal, SIMD y Relaxed SIMD, sin los núcleos combinados Legacy + LSTM.
+`OEM.LSTM_ONLY` selecciona el motor LSTM. Los flags `legacyCore: false` y `legacyLang: false` impiden solicitar soporte Legacy. Esta
+decisión justifica copiar solo las variantes LSTM normal, SIMD y Relaxed SIMD, sin los núcleos combinados Legacy + LSTM.
 
 Los scripts propuestos ejecutarán la sincronización automáticamente:
 
@@ -380,8 +394,8 @@ al entorno autorizado.
 
 ## Referencias
 
-- [Backlog funcional](../../backlog.md)
-- [Especificación del proyecto](../../project-specifications.md)
+- [Backlog funcional](../../01_Gobernance/02_backlog.md)
+- [Especificación del proyecto](../../01_Gobernance/01_project-specifications.md)
 - [Guía de evidencias](../../../evidences/README.md)
 - [Estrategia Git](../../../.ai/specific/05_project-workflows.md#5-estrategia-git-para-backlog-y-slices)
 - [Instalación local de Tesseract.js](https://github.com/naptha/tesseract.js/blob/master/docs/local-installation.md)
@@ -402,5 +416,6 @@ al entorno autorizado.
 - **Propuesta técnica previa a instalación:** aceptada por el Ninja el 2026-12-03 con las correcciones registradas.
 - **Aceptación de la Story:** aprobada por el Ninja el 2026-12-03.
 - **Autorización de Pair:** no concedida.
-- **Adopción definitiva de Tesseract.js:** no concedida; continúa como candidato de evaluación.
+- **Adopción definitiva de Tesseract.js:** no concedida; continúa como candidato de evaluación. ZEUS propondrá su adopción o
+  descarte con evidencias y el Ninja tomará la decisión final al cerrar el slice.
 - **Aceptación funcional del slice:** pendiente.

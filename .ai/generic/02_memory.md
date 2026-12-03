@@ -1,6 +1,6 @@
 # Continuidad entre sesiones
 
-El registro por slice en `docs/development/slices/` y el estado operativo en `.ai/specific/03_tasks.md`
+El registro por slice en `docs/02_Development/02_Slices/` y el estado operativo en `.ai/specific/03_tasks.md`
 permiten reanudar el taller sin reconstruir conversaciones completas.
 
 - Leer solo el último estado y el slice activo antes de continuar.

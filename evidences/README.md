@@ -100,5 +100,5 @@ cuando comiencen los slices autorizados.
 
 ## Referencias
 
-- [Especificación del proyecto](../docs/project-specifications.md)
+- [Especificación del proyecto](../docs/01_Gobernance/01_project-specifications.md)
 - [Visión general](../README.md)

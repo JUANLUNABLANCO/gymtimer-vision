@@ -56,7 +56,8 @@ Una ampliación material del alcance requiere una decisión expresa del human su
 
 El taller utiliza un modelo de trabajo supervisado con responsabilidades explícitas:
 
-- **Human supervisor:** decide el alcance, ejecuta los comandos de terminal, revisa los resultados y acepta cada slice, commit e integración.
+- **Human supervisor:** decide el alcance, ejecuta los comandos de terminal, revisa los resultados y acepta cada slice, commit e
+  integración.
 - **AI coding agent:** propone, implementa y explica los cambios; diseña las comprobaciones; documenta resultados y se detiene en los
   puntos de aprobación establecidos.
 
@@ -113,10 +114,10 @@ gymtimer-vision/
 
 La documentación inicial incluye:
 
-- [Especificación del proyecto](docs/project-specifications.md): objetivos, alcance, requisitos, restricciones y decisiones pendientes.
-- [Inicialización del proyecto](docs/development/01_project-initialization.md): preparación, Git, gobierno y verificaciones realizadas.
+- [Especificación del proyecto](docs/01_Gobernance/01_project-specifications.md): objetivos, alcance, requisitos y restricciones.
+- [Inicialización del proyecto](docs/02_Development/01_Foundations/01_project-initialization.md): preparación, Git y verificaciones.
 - [Guía de evidencias](evidences/README.md): resultados esperados y obtenidos, privacidad, reproducibilidad y trazabilidad.
-- [Aprendizajes del proyecto](docs/lessons-learned.md): conclusiones técnicas y metodológicas consolidadas.
+- [Aprendizajes del proyecto](docs/03_Learnings_Conclusions/01_lessons-learned.md): conclusiones técnicas y metodológicas consolidadas.
 - `private/`: encargo, instrucciones iniciales, material interno y documentación no publicable.
 - `private/youtube/`: material audiovisual local que pueda prepararse en el futuro.
 
@@ -158,7 +159,7 @@ Completado:
 - Especificación inicial y guía de evidencias validadas y publicadas en `main`.
 - Perfil autónomo, workflow por slices y validador reproducible publicados en `main` hasta el commit `dec3a66`.
 - Responsabilidades documentales definidas y preparación histórica reconstruida localmente.
-- [Backlog funcional](docs/backlog.md) aprobado por el human supervisor el 2026-12-02.
+- [Backlog funcional](docs/01_Gobernance/02_backlog.md) aprobado por el human supervisor el 2026-12-02.
 
 Pendiente:
 

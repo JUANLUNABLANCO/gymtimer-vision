@@ -48,14 +48,14 @@ Contiene el desarrollo técnico y metodológico del proyecto.
 
 Debe permitir comprender qué se ha construido, por qué se tomaron determinadas decisiones y cómo evolucionó la implementación.
 
-| Ubicación                                       | Responsabilidad                                                             |
-| ----------------------------------------------- | --------------------------------------------------------------------------- |
-| `docs/project-specifications.md`                | Objetivos, requisitos, restricciones y criterios generales                  |
-| `docs/backlog.md`                               | Features, slices previstos, prioridades, dependencias y aceptación resumida |
-| `docs/development/`                             | Registro técnico de la construcción y evolución del proyecto                |
-| `docs/development/01_project-initialization.md` | Preparación del proyecto antes del desarrollo funcional                     |
-| `docs/development/slices/`                      | Definición, ejecución, pruebas y resultados de cada slice funcional         |
-| `docs/lessons-learned.md`                       | Aprendizajes técnicos y metodológicos consolidados                          |
+| Ubicación | Responsabilidad |
+| --- | --- |
+| [Índice de `docs/`](../../docs/README.md) | Entrada y navegación de toda la documentación pública |
+| `docs/01_Gobernance/01_project-specifications.md` | Objetivos, requisitos, restricciones y criterios generales |
+| `docs/01_Gobernance/02_backlog.md` | Features, slices previstos, prioridades, dependencias y aceptación resumida |
+| `docs/02_Development/01_Foundations/` | Inicialización, stack y decisiones técnicas |
+| `docs/02_Development/02_Slices/` | Definición, ejecución, pruebas y resultados de cada slice funcional |
+| `docs/03_Learnings_Conclusions/01_lessons-learned.md` | Aprendizajes técnicos y metodológicos consolidados |
 
 ### Estructura de referencia
 
@@ -63,23 +63,28 @@ El siguiente árbol es un ejemplo de organización, no una orden de crear archiv
 
 ```text
 docs/
-├── project-specifications.md
-├── backlog.md
-├── lessons-learned.md
-└── development/
-    ├── 01_project-initialization.md
-    └── slices/
-        ├── 01_ocr-local.md
-        ├── 02_emom-interpreter.md
-        └── 03_integration-validation.md
+├── 01_Gobernance/
+│   ├── 01_project-specifications.md
+│   └── 02_backlog.md
+├── 02_Development/
+│   ├── 01_Foundations/
+│   │   ├── 01_project-initialization.md
+│   │   ├── 02_technology-stack.md
+│   │   └── 03_technical-decisions.md
+│   └── 02_Slices/
+│       └── 01-ocr-local.md
+├── 03_Learnings_Conclusions/
+│   └── 01_lessons-learned.md
+├── README.md
+└── structure.md
 ```
 
 Los nombres y el número de slices son ilustrativos: ZEUS debe proponerlos mediante `to-vertical-slices` y el Ninja aprobarlos.
 
 La inicialización **no es un slice vertical funcional**. Por eso se documenta fuera de `slices/`.
 
-CI/CD u otras capacidades transversales se documentarán en `docs/development/` cuando realmente se incorporen. Solo se crearán subcarpetas
-propias si existe contenido suficiente para justificarlas; no se presupone una fase `02_CI-CD/`.
+CI/CD u otras capacidades transversales se documentarán en `docs/02_Development/` cuando realmente se incorporen. Solo se crearán
+subcarpetas propias si existe contenido suficiente para justificarlas; no se presupone una fase `03_CI-CD/`.
 
 ### Backlog
 
@@ -91,9 +96,10 @@ ZEUS propone el backlog mediante la skill `to-vertical-slices`.
 
 El Ninja revisa y aprueba su contenido antes de iniciar la implementación.
 
-Antes de esa aprobación, la propuesta se presenta para revisión y no se convierte automáticamente en `docs/backlog.md`. Una vez
-aprobada, el agente registra allí la versión acordada directamente en `main` si la autorización vigente permite modificar archivos. La
-[estrategia Git](./05_project-workflows.md#5-estrategia-git-para-backlog-y-slices) determina la secuencia de publicación.
+Antes de esa aprobación, la propuesta se presenta para revisión y no se convierte automáticamente en
+`docs/01_Gobernance/02_backlog.md`. Una vez aprobada, el agente registra allí la versión acordada directamente en `main` si la autorización
+vigente permite modificar archivos. La [estrategia Git](./05_project-workflows.md#5-estrategia-git-para-backlog-y-slices) determina la
+secuencia de publicación.
 
 `03_tasks.md` debe enlazar el backlog y reflejar su estado operativo sin reproducirlo.
 
@@ -101,7 +107,7 @@ aprobada, el agente registra allí la versión acordada directamente en `main` s
 
 Documentar la preparación inicial en:
 
-`docs/development/01_project-initialization.md`
+`docs/02_Development/01_Foundations/01_project-initialization.md`
 
 Este documento es un registro de preparación, no un slice vertical funcional; su numeración no forma parte de la secuencia de slices.
 
@@ -127,7 +133,7 @@ Documentar cada slice aprobado en un archivo independiente.
 
 Ejemplo:
 
-`docs/development/slices/01_ocr-local.md`
+`docs/02_Development/02_Slices/01-ocr-local.md`
 
 Cada documento debe recoger, según corresponda:
 
@@ -144,7 +150,7 @@ Cada documento debe recoger, según corresponda:
 
 Documentar detalladamente solo el slice en preparación o ejecución.
 
-Los slices futuros permanecen descritos brevemente en `docs/backlog.md`.
+Los slices futuros permanecen descritos brevemente en `docs/01_Gobernance/02_backlog.md`.
 
 El archivo del primer slice se crea solo después de aprobar el backlog y autorizar el paso a Story. Aprobar el backlog no autoriza a
 implementar código, crear una rama ni iniciar Pair. Tras autorizar Story, el documento se crea en la rama
@@ -154,7 +160,7 @@ La documentación debe distinguir entre planificación, implementación realizad
 
 ### Aprendizajes
 
-`docs/lessons-learned.md` recoge conocimientos reutilizables obtenidos durante el proyecto.
+`docs/03_Learnings_Conclusions/01_lessons-learned.md` recoge conocimientos reutilizables obtenidos durante el proyecto.
 
 No debe convertirse en una copia del historial de cada slice.
 

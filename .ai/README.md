@@ -5,7 +5,7 @@ Esta carpeta contiene instrucciones operativas publicables y aplicables al proye
 - [`generic/00_readme.md`](generic/00_readme.md): reglas compartidas para este taller.
 - [`specific/00_readme.md`](specific/00_readme.md): contexto, estado y workflow de GymTimer Vision.
 - [`specific/04_documentation.md`](specific/04_documentation.md): responsabilidades y ubicación de la documentación.
-- [`scripts/README.md`](scripts/README.md): validación Markdown.
+- [`scripts/README.md`](scripts/README.md): utilidades locales y validación Markdown.
 - [`project.yaml`](project.yaml): identidad estable del taller dentro de OLYMPUS.
 - [`management-profile.yaml`](management-profile.yaml): perfil autónomo que impide sustituir su capa genérica local.
 
