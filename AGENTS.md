@@ -26,3 +26,31 @@ Punto de entrada para agentes que trabajan en este taller.
 - Al mover o renombrar archivos, localizar y corregir los enlaces relativos afectados.
 - Validar los Markdown modificados antes de finalizar.
 - Indicar qué se cambió, qué se probó, qué no se verificó y qué queda pendiente.
+- No declarar completada una tarea con errores conocidos.
+- Aplicar el contrato de salida vigente.
+
+Si se crearon o modificaron archivos, la respuesta final debe terminar con un único bloque de código con un comando por archivo:
+
+separado por tipos de archivos, ejemplo: (son ejemplos inventados, pueden no coincidir con rutas y archivos verdaderos, no tener en cuenta.)
+
+```bash
+# Control
+code ".ai/specific/02_architecture.md"
+code ".ai/specific/03_tasks.md"
+code ".ai/specific/05_project-workflows.md"
+code ".ai/specific/memory/20261203_daily.md"
+code ".ai/specific/generated/projects-overview.md"
+code ".ai/specific/state/projects-registry.json"
+code ".ai/general-skills-catalog.md"
+
+# Docs
+code "README.md"
+code "docs/README.md"
+code "docs/structure.md"
+code "docs/01_Gobernance/README.md"
+
+# Others
+code "ruta/relativa/archivo.ext"
+```
+
+Usar rutas relativas a la raíz del proyecto, incluir solo los archivos creados o modificados y no añadir texto después del bloque.

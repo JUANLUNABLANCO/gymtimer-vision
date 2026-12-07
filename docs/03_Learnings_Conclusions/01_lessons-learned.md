@@ -187,16 +187,18 @@ La metodología todavía no se ha validado mediante la ejecución completa de un
 
 ---
 
-## Organización documental estandarizada de proyectos
+## 3. Sesión 2026-12-03 - Documentación
+
+### 3.1. Organización documental estandarizada de proyectos
 
 **Reutilizable:** Sí
 
-### Contexto
+#### Contexto
 
 La documentación de GymTimer Vision se reorganizó para que cada tipo de información tenga una ubicación predecible y una ruta de navegación
 explícita.
 
-### Aprendizaje
+#### Aprendizaje
 
 Una estructura documental pequeña resulta más fácil de mantener cuando separa gobierno, desarrollo y aprendizaje mediante carpetas
 numeradas. Cada carpeta conserva una responsabilidad concreta y utiliza un `README.md` como índice con enlaces relativos.
@@ -205,12 +207,12 @@ Las instrucciones del agente permanecen en `.ai/`, la documentación pública en
 resultados verificables en `evidences/`. En este taller, `.ai/specific/04_documentation.md` define la ubicación canónica y enlaza el índice
 principal `docs/README.md`.
 
-### Cuándo usar
+#### Cuándo usar
 
 Es aplicable cuando un proyecto acumula documentación de gobierno, construcción y aprendizaje que debe poder localizarse sin conocer su
 historial previo.
 
-### Cómo usar
+#### Cómo usar
 
 1. Definir una responsabilidad por carpeta y documento.
 2. Numerar carpetas y archivos cuando el orden de lectura sea relevante.
@@ -220,32 +222,11 @@ historial previo.
 5. Utilizar enlaces relativos y validarlos después de cada movimiento o renombrado.
 6. Conservar en las instrucciones del proyecto el mapa canónico de responsabilidades documentales.
 
-### Observaciones
+#### Observaciones
 
 La separación entre `.ai/`, `docs/`, `private/` y `evidences/` es una convención generalizable. Los nombres concretos de las carpetas
 internas, el backlog, las decisiones OCR y los documentos de slices pertenecen a GymTimer Vision. `Reutilizable: Sí` identifica este
 aprendizaje como candidato para otros proyectos, pero no lo convierte automáticamente en una regla global.
-
----
-
-## 3. Próxima validación — Primer slice funcional
-
-**Estado:** pendiente.
-
-**Objetivo:** fotografía → OCR local en el navegador → texto reconocido.
-
-El primer slice permitirá comprobar:
-
-- Si las instrucciones para el AI coding agent son suficientes y no generan contradicciones.
-- Si la estructura documental resulta práctica durante el desarrollo real.
-- Si la estrategia de ramas y commits facilita la supervisión humana.
-- Si las pruebas y evidencias permiten verificar resultados.
-- Si el seguimiento de tareas garantiza continuidad entre sesiones.
-- Si aparecen necesidades reales que justifiquen ampliar `.ai/`.
-
-Tesseract.js se considera una tecnología candidata, pendiente de evaluación.
-
-No se considera validada ninguna capacidad de OCR hasta disponer de pruebas y resultados reproducibles.
 
 ---
 
