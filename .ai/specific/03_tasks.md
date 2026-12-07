@@ -1,6 +1,6 @@
 # Estado operativo del taller
 
-**Estado:** organización documental completada y Story de `01-ocr-local` aprobada; Pair e implementación funcional no iniciados.
+**Estado:** Fase I de preparación técnica de `01-ocr-local` completada; Fase II no autorizada.
 
 ## Completado
 
@@ -31,14 +31,19 @@
 - Evaluación de Tesseract.js condicionada a precisión, rendimiento, compatibilidad, estabilidad de memoria y privacidad observables.
 - Aprendizaje reutilizable sobre organización documental registrado mediante `capture-project-knowledge`.
 - Treinta y siete documentos Markdown públicos y sus enlaces locales validados tras la reorganización.
+- Cierre documental publicado en `main` mediante el commit `97fa0f5` y rama `feature/01-ocr-local` actualizada por fast-forward.
+- Seis dependencias exactas instaladas y comprobadas con Node.js `24.18.1` y npm `11.16.0` en WSL.
+- `package.json` y `package-lock.json` creados y comprobados con seis versiones directas fijadas exactamente.
+- Árbol npm coherente, auditoría con cero vulnerabilidades y recursos fuente de worker, núcleos LSTM y modelo `eng` presentes.
+- Procedimiento reproducible con Node.js `24.18.1` y `npm ci` registrado en el technology stack.
 
 ## Siguiente paso
 
-- Confirmar muestras, dispositivo y acceso móvil y solicitar autorización separada para iniciar Pair e instalar dependencias.
+- Solicitar autorización separada para iniciar la Fase II de Pair, implementación y pruebas unitarias.
 
 ## Pendientes
 
-- Confirmar las muestras autorizadas, el dispositivo y el acceso móvil.
-- Autorizar separadamente Pair, dependencias, implementación, pruebas y evidencias.
+- Autorizar la Fase II de Pair, implementación y pruebas unitarias.
+- Autorizar posteriormente la Fase III de build, comprobación móvil, OCR real y evidencias.
 
 No actualizar este archivo con hechos no comprobados del repositorio local.

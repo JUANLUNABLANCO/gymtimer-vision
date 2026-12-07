@@ -2,8 +2,8 @@
 
 ## Estado
 
-La Story de `01-ocr-local` está aprobada. Pair, instalación, implementación, pruebas funcionales y evidencias continúan pendientes de
-autorización separada. Las tecnologías aprobadas todavía no están instaladas.
+La Fase I de `01-ocr-local` está completada y las dependencias aprobadas están instaladas. Pair, implementación, pruebas funcionales y
+evidencias continúan pendientes de sus fases autorizadas. La instalación no implica la adopción definitiva de Tesseract.js.
 
 ## Base técnica del primer slice
 
@@ -20,6 +20,18 @@ servicio externo.
 
 La evaluación permite comprobar pronto la principal incertidumbre del proyecto sin convertir una propuesta tecnológica en una dependencia
 definitiva.
+
+## Distribución observada de Tesseract.js Core 7
+
+La comprobación inicial utilizó el patrón `tesseract-core-lstm*.wasm.js`, que solo localizó la variante normal porque las variantes SIMD
+sitúan su identificador antes de `-lstm`. La enumeración completa del paquete confirmó estos tres cargadores aprobados:
+
+- `tesseract-core-lstm.wasm.js`.
+- `tesseract-core-simd-lstm.wasm.js`.
+- `tesseract-core-relaxedsimd-lstm.wasm.js`.
+
+También se comprobaron sus binarios `.wasm`. No faltaba ningún recurso: la incidencia era el patrón de búsqueda. La selección y copia de
+estos archivos corresponderá al script de sincronización de la Fase II; esta verificación no adelanta su implementación.
 
 ## Requisitos mínimos para su adopción
 

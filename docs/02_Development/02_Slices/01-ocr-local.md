@@ -5,12 +5,26 @@
 - **Fase:** Story aprobada por el Ninja el 2026-12-03.
 - **Rama:** `feature/01-ocr-local`.
 - **Implementación:** no iniciada.
-- **Dependencias funcionales:** no instaladas.
+- **Dependencias funcionales:** instaladas y comprobadas durante la Fase I; configuración reproducible registrada.
 - **Pruebas y evidencias:** no ejecutadas ni generadas.
-- **Pair:** pendiente de aprobación expresa del Ninja.
+- **Pair:** pendiente de autorización expresa para la Fase II.
 
-La aprobación de esta Story no autoriza Pair, instalar dependencias, implementar código, ejecutar pruebas funcionales, generar evidencias,
-realizar commits ni publicar la rama. Tesseract.js continúa siendo un candidato de evaluación y no una dependencia adoptada definitivamente.
+La aprobación original de esta Story no autorizó Pair ni implementación. La Fase I autorizó posteriormente la instalación y su cierre Git,
+pero no la Fase II, las pruebas funcionales ni las evidencias. Tesseract.js continúa siendo un candidato de evaluación.
+
+### Preparación técnica de la Fase I — 2026-12-07
+
+- El cierre documental se publicó en `main` mediante el commit `97fa0f5`.
+- `feature/01-ocr-local` se actualizó por fast-forward y quedó sincronizada con su rama remota en ese commit.
+- Se crearon `package.json` y `package-lock.json`; ambos registran las seis versiones directas fijadas exactamente.
+- Se instalaron las seis versiones exactas aprobadas con Node.js `24.18.1` y npm `11.16.0` en WSL.
+- `npm ls --depth=0` confirmó un árbol coherente y las instalaciones informaron cero vulnerabilidades.
+- Se comprobaron el worker, el modelo inglés y las variantes LSTM normal, SIMD y Relaxed SIMD. La incidencia de localización quedó resuelta
+  en las [decisiones técnicas](../01_Foundations/03_technical-decisions.md#distribución-observada-de-tesseractjs-core-7).
+- El [technology stack](../01_Foundations/02_technology-stack.md#entorno-reproducible) registra la recuperación mediante `npm ci`.
+- npm mantuvo bloqueado el script opcional de instalación de Tesseract.js; no se autorizó ni fue necesario para preparar los recursos.
+
+No se crearon scripts, interfaz, módulos OCR ni pruebas, y no se ejecutaron build, servidor, OCR ni verificaciones móviles.
 
 ## Objetivo y valor
 
@@ -106,18 +120,17 @@ No se han aprobado umbrales numéricos para precisión, rendimiento o memoria. S
 evidencias, las limitaciones y las alternativas antes de continuar. Solo el Ninja puede autorizar la adopción, el descarte o la sustitución
 del motor OCR.
 
-### Información necesaria antes de Pair
+### Información de entrada para Pair
 
-- Modelo y versión reales del teléfono, sistema operativo y Chrome.
-- Fotografías autorizadas para la evaluación y política de conservación de cada una.
-- Texto esperado o transcripción manual de cada muestra.
-- Forma de acceso del teléfono al servidor de desarrollo.
-- Aprobación de las versiones exactas, comandos e impacto de instalación propuestos.
-- Autorización separada para instalar dependencias y comenzar Pair.
+- Consultar los datos ya aportados sobre teléfono, sistema operativo y Chrome sin trasladar material privado al repositorio.
+- Utilizar únicamente las fotografías y transcripciones autorizadas, respetando su política de conservación.
+- Confirmar durante la Fase II el mecanismo de acceso del teléfono al servidor de desarrollo.
+- Utilizar las versiones exactas ya instaladas y registradas en el lockfile.
+- Obtener autorización expresa para iniciar la Fase II de Pair, implementación y pruebas unitarias.
 
-### Versiones propuestas y compatibilidad
+### Versiones instaladas y compatibilidad
 
-Consulta realizada el 2026-12-03 contra el registro npm y los binarios disponibles en WSL:
+Versiones consultadas el 2026-12-03 e instaladas y comprobadas durante la Fase I el 2026-12-07:
 
 - **Node.js `24.18.1`:** versión ya instalada mediante NVM. Cumple los requisitos de Vite y Vitest propuestos.
 - **npm `11.16.0`:** versión asociada al Node.js instalado. No se propone actualizarla para este slice.
@@ -258,8 +271,7 @@ equivalentes a `vanilla-ts`, preservando la documentación y configuración exis
 
 ### Comandos exactos propuestos
 
-Estos comandos se ejecutarían desde la raíz del proyecto en WSL y no están autorizados todavía. Presuponen que Pair ha creado y presentado
-previamente el `package.json` mínimo.
+Estos comandos se ejecutaron desde la raíz del proyecto en WSL durante la Fase I, después de crear el `package.json` mínimo autorizado.
 
 ```bash
 source "$HOME/.nvm/nvm.sh"
@@ -386,12 +398,6 @@ al entorno autorizado.
 - Medir el coste real de descarga, inicialización, tiempo de OCR y memoria en móvil.
 - Evaluar una dependencia por resultados antes de adoptarla para los siguientes slices.
 
-## Datos y autorizaciones requeridos antes de Pair
-
-- Confirmar las muestras autorizadas y su política de conservación.
-- Confirmar dispositivo, versiones y mecanismo de acceso desde el teléfono.
-- Autorizar separadamente Pair, instalaciones, implementación, pruebas y evidencias.
-
 ## Referencias
 
 - [Backlog funcional](../../01_Gobernance/02_backlog.md)
@@ -415,7 +421,8 @@ al entorno autorizado.
 - **Criterios verificados:** ninguno; Story no equivale a verificación.
 - **Propuesta técnica previa a instalación:** aceptada por el Ninja el 2026-12-03 con las correcciones registradas.
 - **Aceptación de la Story:** aprobada por el Ninja el 2026-12-03.
-- **Autorización de Pair:** no concedida.
+- **Preparación técnica de la Fase I:** completada el 2026-12-07 con configuración reproducible registrada.
+- **Autorización de Pair para la Fase II:** no concedida.
 - **Adopción definitiva de Tesseract.js:** no concedida; continúa como candidato de evaluación. ZEUS propondrá su adopción o
   descarte con evidencias y el Ninja tomará la decisión final al cerrar el slice.
 - **Aceptación funcional del slice:** pendiente.
